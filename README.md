@@ -1,7 +1,7 @@
 # Cheikh Diome
 
 M2 student in Banking & Finance at UCAD (Dakar), focused on financial
-analysis and quantitative finance. Self-taught in quant methods.
+analysis and quantitative finance.
 
 ## Current work
 - Master's thesis: AI and market risk management (VaR, ML/Deep Learning)
