@@ -1,16 +1,15 @@
-## Hi there 👋
+# Cheikh Diome
 
-<!--
-**diomcheikh00-alt/diomcheikh00-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M2 student in Banking & Finance at UCAD (Dakar), focused on financial
+analysis and quantitative finance. Self-taught in quant methods.
 
-Here are some ideas to get you started:
+## Current work
+- Master's thesis: AI and market risk management (VaR, ML/Deep Learning)
+- Market risk tools in Python, applied to BRVM/WAEMU markets
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python (pandas, NumPy, SciPy) · Excel · Power BI · EViews · Stata
+Valuation (DCF, CAPM) · Value at Risk · Monte Carlo
+
+---
+*Research and educational projects. Not investment advice.*
